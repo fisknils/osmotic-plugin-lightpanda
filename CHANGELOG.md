@@ -6,6 +6,12 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-10
+
+### Changed
+
+- Works with osmotic 4 as well as 3: the `osmotic` peer dependency is `^3.0.0 || ^4.0.0`.
+
 ## [1.0.0] - 2026-11-14
 
 The API is now stable. No changes in behavior since 0.3.0.
