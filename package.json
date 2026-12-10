@@ -1,6 +1,6 @@
 {
 	"name": "osmotic-plugin-lightpanda",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "osmotic plugin that renders pages with the lightweight Lightpanda browser, so content built by JavaScript can be scraped without Chromium",
 	"keywords": [
 		"osmotic-plugin",
@@ -50,7 +50,7 @@
 	},
 	"peerDependencies": {
 		"@lightpanda/browser": "^1.2.0",
-		"osmotic": "^3.0.0"
+		"osmotic": "^3.0.0 || ^4.0.0"
 	},
 	"devDependencies": {
 		"@lightpanda/browser": "^1.2.0",

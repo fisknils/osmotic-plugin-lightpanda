@@ -31,7 +31,7 @@ Osmotic.get('https://quotes.toscrape.com/js/')
 npm install osmotic osmotic-plugin-lightpanda @lightpanda/browser
 ```
 
-`osmotic` (version 3) is a peer dependency. [`@lightpanda/browser`](https://www.npmjs.com/package/@lightpanda/browser)
+`osmotic` (version 3 or 4) is a peer dependency. [`@lightpanda/browser`](https://www.npmjs.com/package/@lightpanda/browser)
 downloads the latest nightly Lightpanda binary when it's installed, into `~/.cache/lightpanda-node/`; the plugin finds
 it there. It's an optional peer dependency, since you can provide Lightpanda in other ways:
 
